@@ -1,6 +1,7 @@
 Welcome to tigerbrain's Alexa and MyQ Multi Door Support wiki!
 
 # Project History
+* 05-FEB-2017:  Updated lambda-upload.zip file to reflect the latest endpoint discovered on 04-FEB-2017.
 * 03-FEB-2017:  Forked jbnunn's repository to release an enhanced and fully working version of the
                 modified code that support activating a second garage door under a single MyQ gateway
                 along with some feature enhancements that help simply installation and introduce
