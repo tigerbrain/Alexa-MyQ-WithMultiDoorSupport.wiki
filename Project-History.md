@@ -8,7 +8,8 @@ Welcome to tigerbrain's Alexa and MyQ Multi Door Support wiki!
 * 03-FEB-2017:  Created a fork of jbnunn's repository to release an enhanced and fully working version of
                 the modified code that supports activating a second garage door under a single MyQ gateway
                 along with some feature enhancements that help simplify installation and introduce
-                an ability to configure Alexa to only close garages if so desired for security reasons.
+                an ability to configure Alexa to only allow her to close garages (but never to open) if so 
+                desired for security reasons.
 * 31-JAN-2017:  First release of the modified code.  The code worked partially but still failed to
                 address the issue of activating the second garage door.
 * 29-JAN-2017:  Through the official Chamberlain forum, I discovered that jbnunn's code, though fully
