@@ -1,0 +1,1 @@
+See video on how it works => https://www.dropbox.com/s/8k582am6561i3hm/myq%20garage%20door.mp4?dl=0
